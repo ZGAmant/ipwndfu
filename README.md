@@ -1,5 +1,5 @@
 ![](repo/ipwndfu.png)
-# Open-source jailbreaking tool for many iOS devices
+# 开源iOS设备越狱工具
 
 
 **Read [disclaimer](#disclaimer) before using this software.*
